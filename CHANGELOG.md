@@ -5,17 +5,23 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+
 ## [Unreleased]
+
+
+## [1.7.0] - 2026-12-17
 
 ### Changed
 
 - Changed Docker images to be based on the Wultra base image [(#457)](https://github.com/wultra/user-data-store/issues/457)
 - Database migrations are no longer part of the application Docker image; they are now performed by a separate init Docker image [(#457)](https://github.com/wultra/user-data-store/issues/457)
 
+
 ### Fixed
 
 - Fixed default logging silently dropping structured `kv()` log data [(#463)](https://github.com/wultra/user-data-store/issues/463)
 - Fixed unsupported `omitEmptyFields` property and duplicated `appname` field in the JSON logging configuration [(#463)](https://github.com/wultra/user-data-store/issues/463)
+
 
 ## [1.6.0] - 2026-07-21
 
@@ -25,6 +31,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Added Artifact Signing documentation [(#407)](https://github.com/wultra/user-data-store/pull/407)
 - Enabled filtering in the GET documents API by document type and attributes [(#423)](https://github.com/wultra/user-data-store/issues/423)
 
+
 ### Changed
 
 - Improved structured logging with action, state, and contextual identifiers [(#416)](https://github.com/wultra/user-data-store/issues/416)
@@ -33,9 +40,11 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Upgraded Docker base image to OpenJDK 25 [(#430)](https://github.com/wultra/user-data-store/issues/430)
 - Swapped Docker images to use Wultra base images for JRE and Liquibase [(#443)](https://github.com/wultra/user-data-store/issues/443)
 
+
 ### Fixed
 
 - Registered Lombok annotation processor [(#419)](https://github.com/wultra/user-data-store/issues/419)
 
-[unreleased]: https://github.com/wultra/user-data-store/compare/1.6.0...HEAD
+[unreleased]: https://github.com/wultra/user-data-store/compare/1.7.0...HEAD
+[1.7.0]: https://github.com/wultra/user-data-store/compare/1.6.0...1.7.0
 [1.6.0]: https://github.com/wultra/user-data-store/compare/1.5.0...1.6.0
