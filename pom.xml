@@ -46,7 +46,7 @@
         <wultra-core.version>2.4.0-SNAPSHOT</wultra-core.version>
         <powerauth-crypto.version>2.4.0-SNAPSHOT</powerauth-crypto.version>
 
-        <swagger-annotations-jakarta.version>2.2.56</swagger-annotations-jakarta.version>
+        <swagger-annotations.version>3.0.0</swagger-annotations.version>
         <springdoc-openapi-starter-webmvc-ui.version>3.3.0</springdoc-openapi-starter-webmvc-ui.version>
         <logstash.version>9.0</logstash.version>
         <commons-csv.version>1.14.1</commons-csv.version>
