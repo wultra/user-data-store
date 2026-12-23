@@ -11,6 +11,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 ### Changed
 
 - Updated Spring Boot to 4.2.x
+- Replaced the `swagger-annotations-jakarta` dependency with `swagger-annotations` 3.0.0, which also changes the transitive dependencies of the client libraries [(#489)](https://github.com/wultra/user-data-store/issues/489)
 
 
 ## [1.7.0] - 2026-12-23
